@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campinas Vinil · discos de vinil garimpados em Campinas</title>
+<meta name="description" content="Discos de vinil usados, garimpados em Campinas e avaliados com nota honesta de capa e mídia. Retirada em Campinas e envio para todo o Brasil.">
+<meta name="theme-color" content="#17130F">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Campinas Vinil · discos garimpados, nota honesta">
+<meta property="og:description" content="Vinil usado avaliado de perto, com capa e mídia em notas separadas. Retirada em Campinas e envio para todo o Brasil.">
+<meta property="og:image" content="https://campinasvinil.com.br/img/compartilhar.png">
+<meta property="og:url" content="https://campinasvinil.com.br/">
+<link rel="icon" href="img/simbolo-pos.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;600&display=swap">
+<style>
+:root{
+  --papel:#F3ECDF; --elevado:#FBF7EF; --recuado:#E9E0CF;
+  --vinil:#17130F; --tinta-suave:#665C51; --linha:#D8CDBB; --linha-forte:#8C8171;
+  --selo:#E04A2A; --selo-vivo:#F26A48; --selo-texto:#B4361B;
+  --mogiana:#1D5A45; --mogiana-clara:#6DBA97; --opus:#F2B33D;
+  --display:'Bricolage Grotesque',system-ui,sans-serif;
+  --texto:'Instrument Sans',system-ui,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,monospace;
+  --larg:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--papel);color:var(--vinil);font:17px/1.55 var(--texto);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.wrap{max-width:var(--larg);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);font-weight:800;font-variation-settings:'wdth' 75;letter-spacing:-.02em;line-height:.95;margin:0}
+h2{font-size:clamp(40px,7vw,72px)}
+h3{font-size:28px;line-height:1}
+p{margin:0}
+.mono{font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.ponto{color:var(--selo)}
+.sulco .ponto{color:var(--selo-vivo)}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:6px;font:600 17px/1 var(--texto);text-decoration:none;border:2px solid transparent;transition:transform .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-selo{background:var(--selo-vivo);color:var(--vinil)}
+.btn-contorno{border-color:#7C7264;color:var(--papel)}
+.btn-contorno:hover{border-color:var(--papel)}
+.btn-tinta{background:var(--vinil);color:var(--papel)}
+.btn-claro{background:var(--papel);color:var(--mogiana)}
+.seta{font-family:var(--mono);font-size:15px}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:10;background:var(--papel);border-bottom:1px solid var(--linha)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.topo img{height:40px;width:auto}
+.topo nav{display:none;gap:28px;font-weight:600;font-size:15px}
+.topo nav a{text-decoration:none}
+.topo nav a:hover{color:var(--selo-texto)}
+.topo .btn{min-height:42px;padding:0 16px;font-size:15px;background:var(--vinil);color:var(--papel)}
+@media(min-width:860px){.topo nav{display:flex}}
+
+/* hero */
+.sulco{background:var(--vinil);color:var(--papel)}
+.hero{overflow:hidden}
+.hero .wrap{display:grid;gap:40px;padding-top:40px;padding-bottom:56px;align-items:center}
+.hero .mono{color:var(--mogiana-clara)}
+.hero h1{font-size:clamp(56px,13vw,128px);margin:16px 0 20px}
+.hero .lead{font-size:19px;color:#CFC5B6;max-width:30em}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.disco-wrap{position:relative;width:min(72%,460px);justify-self:center}
+@media(min-width:860px){.disco-wrap{width:min(100%,460px)}}
+.disco{width:100%;height:auto;animation:gira 14s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.disco{animation:none}.btn{transition:none}html{scroll-behavior:auto}}
+@media(min-width:860px){.hero .wrap{grid-template-columns:1.15fr .85fr;padding-top:88px;padding-bottom:104px}}
+
+/* faixa */
+.faixa{background:var(--selo);color:var(--vinil);overflow:hidden;white-space:nowrap;border-block:2px solid var(--vinil)}
+.faixa p{display:inline-block;padding:14px 0;font-family:var(--mono);font-weight:500;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+
+/* seções */
+section{padding:88px 0}
+.intro{display:grid;gap:16px;margin-bottom:48px;max-width:720px}
+.intro p{font-size:19px;color:var(--tinta-suave)}
+
+.cards{display:grid;gap:16px}
+@media(min-width:760px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--elevado);border:1px solid var(--linha);border-radius:6px;padding:28px;display:grid;gap:12px;align-content:start}
+.card .num{font-family:var(--mono);font-size:13px;color:var(--selo-texto);letter-spacing:.08em}
+.card p{color:var(--tinta-suave)}
+
+/* gradação */
+.gradacao{background:var(--recuado)}
+.escala{display:grid;gap:0;border-top:2px solid var(--vinil)}
+.nota{display:grid;grid-template-columns:88px 1fr;gap:8px 20px;padding:20px 0;border-bottom:1px solid var(--linha-forte)}
+.pilula{grid-row:span 3;align-self:start;display:inline-flex;justify-content:center;align-items:center;height:44px;border-radius:999px;background:var(--vinil);color:var(--papel);font-family:var(--mono);font-weight:500;font-size:15px;letter-spacing:.04em}
+.nota h3{font-size:24px}
+.nota p{font-size:15px;color:var(--tinta-suave)}
+.nota b{font-family:var(--mono);font-size:12px;letter-spacing:.08em;font-weight:500;color:var(--vinil);margin-right:6px}
+@media(min-width:760px){
+  .nota{grid-template-columns:96px 220px 1fr 1fr;align-items:center}
+  .pilula{grid-row:auto}
+}
+.regra{margin-top:32px;display:flex;gap:16px;align-items:flex-start;max-width:720px;font-size:19px}
+.regra img{width:36px;flex:none;margin-top:2px}
+.exemplo{display:inline-flex;margin-top:28px;padding:10px 18px;border-radius:999px;border:2px solid var(--vinil);font-family:var(--mono);font-weight:500;font-size:15px;letter-spacing:.06em}
+
+/* comprar */
+.canais{display:grid;gap:16px}
+@media(min-width:760px){.canais{grid-template-columns:1fr 1fr}}
+.canal{border-radius:6px;padding:32px;display:grid;gap:16px;align-content:start}
+.canal.loja{background:var(--vinil);color:var(--papel)}
+.canal.loja p{color:#CFC5B6}
+.canal.direto{background:var(--elevado);border:1px solid var(--linha)}
+.canal.direto p{color:var(--tinta-suave)}
+.canal ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.canal li{padding-left:22px;position:relative}
+.canal li::before{content:"";position:absolute;left:0;top:.6em;width:10px;height:10px;border-radius:50%;background:var(--selo)}
+.canal.loja li::before{background:var(--selo-vivo)}
+.canal .btn{justify-self:start}
+.canal > .btn,.canal > div:last-child{margin-top:8px}
+.entrega{margin-top:24px;display:grid;gap:12px}
+@media(min-width:760px){.entrega{grid-template-columns:1fr 1fr}}
+.entrega div{padding:20px 24px;border:1px solid var(--linha-forte);border-radius:6px}
+.entrega .mono{color:var(--selo-texto);display:block;margin-bottom:6px}
+
+/* vender */
+.vender{background:var(--mogiana);color:var(--papel)}
+.vender .wrap{display:grid;gap:32px;align-items:center}
+.vender p{font-size:19px;color:#D7E6DD;max-width:34em}
+.vender .mono{color:var(--mogiana-clara)}
+@media(min-width:860px){.vender .wrap{grid-template-columns:1.3fr .7fr}.vender .btn{justify-self:end}}
+
+/* rodapé */
+footer{padding:56px 0 40px}
+footer .wrap{display:grid;gap:28px}
+footer img{width:260px}
+footer nav{display:flex;flex-wrap:wrap;gap:12px 28px;font-weight:600}
+footer nav a{text-decoration:none}
+footer nav a:hover{color:var(--selo-vivo)}
+footer small{color:#9C9284;font-size:14px}
+@media(min-width:860px){footer .wrap{grid-template-columns:1fr auto;align-items:end}footer small{grid-column:1/-1}}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a href="#inicio" aria-label="Campinas Vinil, início"><img src="img/logo-horizontal-pos.svg" alt="Campinas Vinil" width="113" height="40"></a>
+    <nav aria-label="Seções">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#gradacao">Gradação</a>
+      <a href="#comprar">Como comprar</a>
+      <a href="#vender">Vender seus discos</a>
+    </nav>
+    <a class="btn" href="https://campinasvinil.lojavirtualnuvem.com.br">Ver a loja</a>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero sulco" aria-labelledby="titulo">
+    <div class="wrap">
+      <div>
+        <p class="mono">Vinil usado · Campinas/SP</p>
+        <h1 id="titulo">discos garimpados, nota honesta<span class="ponto">.</span></h1>
+        <p class="lead">A gente garimpa vinil em Campinas, avalia capa e disco separadamente e mostra o defeito antes do elogio. Retirada combinada em Campinas ou envio para todo o Brasil.</p>
+        <div class="acoes">
+          <a class="btn btn-selo" href="https://campinasvinil.lojavirtualnuvem.com.br">Ver o estoque <span class="seta" aria-hidden="true">→</span></a>
+          <a class="btn btn-contorno" href="https://wa.me/5519990489155?text=Oi%21%20Vim%20pelo%20site%20da%20Campinas%20Vinil.">Chamar no WhatsApp</a>
+        </div>
+      </div>
+      <div class="disco-wrap" aria-hidden="true">
+        <svg class="disco" viewBox="0 0 400 400" width="400" height="400">
+          <circle cx="200" cy="200" r="198" fill="#0E0B09"/>
+          <g fill="none" stroke="#2E2722" stroke-width="1.5">
+            <circle cx="200" cy="200" r="186"/><circle cx="200" cy="200" r="176"/><circle cx="200" cy="200" r="167"/>
+            <circle cx="200" cy="200" r="158"/><circle cx="200" cy="200" r="148"/><circle cx="200" cy="200" r="139"/>
+            <circle cx="200" cy="200" r="130"/><circle cx="200" cy="200" r="121"/><circle cx="200" cy="200" r="112"/>
+            <circle cx="200" cy="200" r="103"/><circle cx="200" cy="200" r="94"/>
+          </g>
+          <circle cx="200" cy="200" r="150" fill="none" stroke="#4A4037" stroke-width="3"/>
+          <path d="M62 140 A150 150 0 0 1 140 62" fill="none" stroke="#F3ECDF" stroke-opacity=".55" stroke-width="5" stroke-linecap="round"/>
+          <path d="M338 260 A150 150 0 0 1 260 338" fill="none" stroke="#F3ECDF" stroke-opacity=".18" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="200" cy="200" r="74" fill="#F26A48"/>
+          <defs><path id="arco" d="M200 200 m-54 0 a54 54 0 1 1 108 0 a54 54 0 1 1 -108 0"/></defs>
+          <text font-family="IBM Plex Mono, monospace" font-size="11" letter-spacing="3" fill="#17130F"><textPath href="#arco">CAMPINAS VINIL · LADO A · 33⅓ RPM ·</textPath></text>
+          <circle cx="200" cy="200" r="7" fill="#17130F"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="faixa" aria-hidden="true"><p>capa e mídia avaliadas separadamente&nbsp;&nbsp;●&nbsp;&nbsp;3 fotos reais de cada disco&nbsp;&nbsp;●&nbsp;&nbsp;retirada em campinas&nbsp;&nbsp;●&nbsp;&nbsp;envio pro brasil&nbsp;&nbsp;●&nbsp;&nbsp;capa e mídia avaliadas separadamente&nbsp;&nbsp;●&nbsp;&nbsp;3 fotos reais de cada disco&nbsp;&nbsp;●&nbsp;&nbsp;retirada em campinas&nbsp;&nbsp;●&nbsp;&nbsp;envio pro brasil</p></div>
+
+  <section id="como-funciona" aria-labelledby="t-como">
+    <div class="wrap">
+      <div class="intro">
+        <p class="mono">Como funciona</p>
+        <h2 id="t-como">o disco que chega é o disco da foto<span class="ponto">.</span></h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="num">01 · GARIMPO</span>
+          <h3>escolhido de perto</h3>
+          <p>Cada disco passa pela mão antes de entrar no estoque. A gente confere capa, encarte e vinil, e diz o que vem junto e o que falta.</p>
+        </article>
+        <article class="card">
+          <span class="num">02 · NOTA</span>
+          <h3>capa e mídia separadas</h3>
+          <p>Todo anúncio traz duas notas na escala Goldmine, como <span class="mono" style="font-size:12px">CAPA VG+ · MÍDIA EX</span>. Na dúvida entre duas, vale a menor.</p>
+        </article>
+        <article class="card">
+          <span class="num">03 · FOTO</span>
+          <h3>três fotos reais</h3>
+          <p>Frente da capa, verso e o vinil contra a luz mostrando o selo. Sem filtro, porque a cor da capa também é informação. Quer ver tocando? A gente manda vídeo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gradacao" class="gradacao" aria-labelledby="t-grad">
+    <div class="wrap">
+      <div class="intro">
+        <p class="mono">Gradação</p>
+        <h2 id="t-grad">o que cada nota quer dizer<span class="ponto">.</span></h2>
+        <p>É a escala que colecionador do mundo todo entende. Toda nota aparece duas vezes: uma para a capa, outra para o vinil.</p>
+      </div>
+      <div class="escala">
+        <div class="nota"><span class="pilula">SS</span><h3>lacrado</h3><p><b>CAPA</b>Plástico original de fábrica, nunca aberto.</p><p><b>MÍDIA</b>Nunca tocado.</p></div>
+        <div class="nota"><span class="pilula">NM/EX</span><h3>quase novo</h3><p><b>CAPA</b>Sem desgaste relevante.</p><p><b>MÍDIA</b>Brilho total, nenhuma marca visível.</p></div>
+        <div class="nota"><span class="pilula">VG+</span><h3>muito bom +</h3><p><b>CAPA</b>Sinais leves do tempo nas bordas.</p><p><b>MÍDIA</b>Brilhante, no máximo riscos finíssimos que não aparecem no som.</p></div>
+        <div class="nota"><span class="pilula">VG</span><h3>muito bom</h3><p><b>CAPA</b>Desgaste nas quinas, marca de anel, amarelado.</p><p><b>MÍDIA</b>Riscos leves, chiado sutil nos trechos silenciosos.</p></div>
+        <div class="nota"><span class="pilula">VG-</span><h3>bom +</h3><p><b>CAPA</b>Vincos, emenda reforçada, desgaste marcado.</p><p><b>MÍDIA</b>Riscos visíveis, toca sem pular.</p></div>
+        <div class="nota"><span class="pilula">G+</span><h3>regular</h3><p><b>CAPA</b>Rasgo, falta de papel impresso, escrita.</p><p><b>MÍDIA</b>Chiado constante, toca inteiro.</p></div>
+      </div>
+      <p class="regra"><img src="img/simbolo-pos.svg" alt="" width="36" height="46">Reparo feito, como aba recolada ou capa limpa, aparece no anúncio. E a nota da capa nunca sobe por causa de plástico protetor novo.</p>
+    </div>
+  </section>
+
+  <section id="comprar" aria-labelledby="t-comprar">
+    <div class="wrap">
+      <div class="intro">
+        <p class="mono">Como comprar</p>
+        <h2 id="t-comprar">dois jeitos de levar o seu<span class="ponto">.</span></h2>
+      </div>
+      <div class="canais">
+        <article class="canal loja">
+          <span class="mono" style="color:var(--mogiana-clara)">Loja online</span>
+          <h3>escolhe, paga e recebe</h3>
+          <p>O estoque completo, com fotos, notas e preço. O frete é calculado no carrinho.</p>
+          <ul><li>Pix com 5% de desconto ou cartão</li><li>Envio para todo o Brasil</li><li>Retirada em Campinas</li></ul>
+          <a class="btn btn-selo" href="https://campinasvinil.lojavirtualnuvem.com.br">Ir para a loja <span class="seta" aria-hidden="true">→</span></a>
+        </article>
+        <article class="canal direto">
+          <span class="mono" style="color:var(--selo-texto)">Direto com a gente</span>
+          <h3>chama no WhatsApp ou no direct</h3>
+          <p>Bom para tirar dúvida, pedir vídeo do disco tocando ou combinar a retirada em mãos.</p>
+          <ul><li>Pix</li><li>Retirada combinada em Campinas</li><li>Resposta de gente, não de robô</li></ul>
+          <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-tinta" href="https://wa.me/5519990489155?text=Oi%21%20Vim%20pelo%20site%20da%20Campinas%20Vinil.">WhatsApp (19) 99048-9155</a><a class="btn" style="border-color:var(--linha-forte)" href="https://ig.me/m/campinasvinil">Direct do Instagram</a></div>
+        </article>
+      </div>
+      <div class="entrega">
+        <div><span class="mono">📍 Retirada</span>Em Campinas, em ponto e horário combinados pelo WhatsApp.</div>
+        <div><span class="mono">📦 Envio</span>Para todo o Brasil, com o frete calculado na loja ou combinado na mensagem.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vender" class="vender" aria-labelledby="t-vender">
+    <div class="wrap">
+      <div style="display:grid;gap:16px">
+        <p class="mono">A gente compra</p>
+        <h2 id="t-vender">tem discos parados em casa?</h2>
+        <p>Coleção herdada, caixa no armário, discos que ninguém mais toca. Manda uma foto das lombadas no WhatsApp que a gente avalia e faz uma proposta.</p>
+      </div>
+      <a class="btn btn-claro" href="https://wa.me/5519990489155?text=Oi%21%20Tenho%20uns%20discos%20parados%20e%20queria%20uma%20avalia%C3%A7%C3%A3o.">Mandar fotos <span class="seta" aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="sulco">
+  <div class="wrap">
+    <img src="img/assinatura-neg.svg" alt="Campinas Vinil · discos · garimpo · Campinas/SP" width="260" height="71">
+    <nav aria-label="Links">
+      <a href="https://campinasvinil.lojavirtualnuvem.com.br">Loja</a>
+      <a href="https://instagram.com/campinasvinil">Instagram @campinasvinil</a>
+      <a href="https://wa.me/5519990489155?text=Oi%21%20Vim%20pelo%20site%20da%20Campinas%20Vinil.">WhatsApp (19) 99048-9155</a>
+    </nav>
+    <small>© 2026 Campinas Vinil · Campinas/SP</small>
+  </div>
+</footer>
+
+</body>
+</html>

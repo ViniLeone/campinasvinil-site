@@ -1,0 +1,4 @@
+# O site já vai pronto na pasta site/ (gerada por build.py). O Netlify só publica.
+[build]
+  publish = "site"
+  command = ""
