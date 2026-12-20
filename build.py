@@ -151,6 +151,8 @@ def topo(ativo=''):
 '''
 
 
+BREVO_FORM = 'https://d8766dca.sibforms.com/serve/MUIFAKPYuaTdamaoxwZQNErFKE3GVaf0fr7T_XoVgKJe5-VpxRqegoDt0qvF4TTfTr26OlALKCRSCIKLZGfMUuOK7NiPy9OSzmynxiiNFhpFehw685n5Mlt-vWS3Bx5ogFUCabiw7fS8qH4C0boIjBuyc9usLVvIrkxwqfT10IzsAp9RvZDazwAk1YURs8cCsWGu16KfZaBaCeWlGw=='
+
 NEWS = '''<section class="news" id="newsletter" aria-labelledby="t-news">
   <div class="wrap">
     <div class="news-txt">
@@ -158,18 +160,17 @@ NEWS = '''<section class="news" id="newsletter" aria-labelledby="t-news">
       <h2 id="t-news">o garimpo da semana no seu e-mail<span class="ponto">.</span></h2>
       <p>Uma vez por semana: os discos que chegaram, a história de um deles e o aviso antes de ir pro Instagram. Sem spam, sai quando quiser.</p>
     </div>
-    <form class="news-form" name="newsletter" method="POST" action="/obrigado/" data-netlify="true" netlify-honeypot="bot-field">
-      <input type="hidden" name="form-name" value="newsletter">
-      <p class="oculto"><label>Não preencha: <input name="bot-field"></label></p>
-      <label for="news-nome">Nome</label>
-      <input id="news-nome" name="nome" type="text" autocomplete="given-name" placeholder="Seu nome">
+    <form class="news-form" method="POST" action="{BREVO_FORM}">
+      <p class="oculto"><label>Não preencha: <input name="email_address_check" value="" tabindex="-1" autocomplete="off"></label></p>
+      <input type="hidden" name="locale" value="pt">
       <label for="news-email">E-mail</label>
-      <input id="news-email" name="email" type="email" autocomplete="email" required placeholder="voce@email.com">
+      <input id="news-email" name="EMAIL" type="email" autocomplete="email" required placeholder="voce@email.com">
       <button class="btn btn-selo" type="submit">Quero receber <span class="seta" aria-hidden="true">→</span></button>
+      <p class="news-aviso">Você vai receber um e-mail para confirmar a inscrição.</p>
     </form>
   </div>
 </section>
-'''
+'''.replace('{BREVO_FORM}', BREVO_FORM)
 
 RODAPE = f'''<footer class="sulco">
   <div class="wrap">
@@ -485,13 +486,13 @@ def obrigado_page():
     corpo = '''<section class="obrigado">
   <div class="wrap estreito">
     <p class="mono">Newsletter</p>
-    <h1>pronto, você está na lista<span class="ponto">.</span></h1>
-    <p>Toda semana chega o garimpo novo no seu e-mail. Enquanto isso, dá uma olhada nos discos à venda.</p>
+    <h1>falta só confirmar<span class="ponto">.</span></h1>
+    <p>Mandamos um e-mail para você. Clique no link de confirmação e pronto: toda semana chega o garimpo novo. Se não achar, olhe no spam ou em Promoções.</p>
     <p><a class="btn btn-tinta" href="/loja/">Ver os discos <span class="seta" aria-hidden="true">→</span></a></p>
   </div>
 </section>
 '''
-    return pagina('Obrigado · Campinas Vinil', 'Inscrição na newsletter confirmada.', '/obrigado/', corpo, news=False, ld='<meta name="robots" content="noindex">\n')
+    return pagina('Obrigado · Campinas Vinil', 'Confirme sua inscrição na newsletter.', '/obrigado/', corpo, news=False, ld='<meta name="robots" content="noindex">\n')
 
 
 # ---------- home ----------
@@ -647,6 +648,7 @@ h1{font-size:clamp(48px,9vw,96px)}
 .news-form input{font:17px/1.2 var(--texto);padding:14px;border:1.5px solid var(--linha-forte);border-radius:6px;background:var(--elevado);color:var(--vinil)}
 .news-form input:focus{outline:2px solid var(--vinil);outline-offset:1px}
 .news-form .btn{margin-top:12px;cursor:pointer;border:0}
+.news-aviso{font-size:14px;margin:4px 0 0;opacity:.75}
 
 .blog-topo,.post,.obrigado{padding-top:56px}
 .lista-posts{list-style:none;margin:0;padding:0;border-top:2px solid var(--vinil)}
