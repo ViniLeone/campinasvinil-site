@@ -250,7 +250,8 @@ def produto_page(p, imgs):
           {comprar_form(p)}
           <a class="btn btn-linha" href="{e(wa(f"Oi! Vi no site o disco {p['artist']} - {p['title']}. Ainda está disponível?"))}">Perguntar no WhatsApp</a>
         </div>
-        <p class="aviso">Você finaliza a compra na nossa loja segura (Nuvemshop): frete, Pix ou cartão. É peça única.</p>'''
+        <p class="aviso">Você finaliza a compra na nossa loja segura (Nuvemshop): frete, Pix ou cartão. É peça única.</p>
+        <p class="aviso aviso-local">Mora em Campinas? <a href="{e(wa(f"Oi! Moro em Campinas e quero o disco {p['artist']} - {p['title']}. Dá pra combinar a retirada sem frete?"))}">Chame no WhatsApp</a> para combinar a retirada sem frete.</p>'''
     nota = 'Lacrado de fábrica' if p['capa'] == 'SS' else f'Capa <b>{e(p["capa"])}</b> · Disco <b>{e(p["midia"])}</b>'
     corpo = f'''<section class="produto">
   <div class="wrap">
@@ -648,6 +649,7 @@ h1{font-size:clamp(48px,9vw,96px)}
 .news-form input{font:17px/1.2 var(--texto);padding:14px;border:1.5px solid var(--linha-forte);border-radius:6px;background:var(--elevado);color:var(--vinil)}
 .news-form input:focus{outline:2px solid var(--vinil);outline-offset:1px}
 .news-form .btn{margin-top:12px;cursor:pointer;border:0}
+.aviso-local a{color:inherit;font-weight:600;text-decoration:underline}
 .news-aviso{font-size:14px;margin:4px 0 0;opacity:.75}
 
 .blog-topo,.post,.obrigado{padding-top:56px}

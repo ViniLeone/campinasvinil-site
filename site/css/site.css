@@ -234,6 +234,7 @@ h1{font-size:clamp(48px,9vw,96px)}
 .news-form input{font:17px/1.2 var(--texto);padding:14px;border:1.5px solid var(--linha-forte);border-radius:6px;background:var(--elevado);color:var(--vinil)}
 .news-form input:focus{outline:2px solid var(--vinil);outline-offset:1px}
 .news-form .btn{margin-top:12px;cursor:pointer;border:0}
+.aviso-local a{color:inherit;font-weight:600;text-decoration:underline}
 .news-aviso{font-size:14px;margin:4px 0 0;opacity:.75}
 
 .blog-topo,.post,.obrigado{padding-top:56px}
