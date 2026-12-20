@@ -17,9 +17,7 @@
   "cat": [
    "Punk e surf"
   ],
-  "vendido": true,
-  "desde": "2026-12-19",
-  "vendido_em": "2026-12-20"
+  "vendido": false
  },
  {
   "id": "386789267",
@@ -38,9 +36,7 @@
   "cat": [
    "Punk e surf"
   ],
-  "vendido": true,
-  "desde": "2026-12-19",
-  "vendido_em": "2026-12-20"
+  "vendido": false
  },
  {
   "id": "386790736",
@@ -59,9 +55,7 @@
   "cat": [
    "MPB"
   ],
-  "vendido": true,
-  "desde": "2026-12-19",
-  "vendido_em": "2026-12-20"
+  "vendido": false
  },
  {
   "id": "386790688",
@@ -82,9 +76,7 @@
   "cat": [
    "MPB"
   ],
-  "vendido": true,
-  "desde": "2026-12-19",
-  "vendido_em": "2026-12-20"
+  "vendido": false
  },
  {
   "id": "386790793",
@@ -106,9 +98,7 @@
   "cat": [
    "MPB"
   ],
-  "vendido": true,
-  "desde": "2026-12-19",
-  "vendido_em": "2026-12-20"
+  "vendido": false
  },
  {
   "id": "386790320",
@@ -129,9 +119,7 @@
   "cat": [
    "MPB"
   ],
-  "vendido": true,
-  "desde": "2026-12-19",
-  "vendido_em": "2026-12-20"
+  "vendido": false
  },
  {
   "id": "386790583",
@@ -151,9 +139,7 @@
   "cat": [
    "MPB"
   ],
-  "vendido": true,
-  "desde": "2026-12-19",
-  "vendido_em": "2026-12-20"
+  "vendido": false
  },
  {
   "id": "386790291",
@@ -172,9 +158,7 @@
   "cat": [
    "Internacional"
   ],
-  "vendido": true,
-  "desde": "2026-12-19",
-  "vendido_em": "2026-12-20"
+  "vendido": false
  },
  {
   "id": "386790484",
@@ -193,9 +177,7 @@
   "cat": [
    "Internacional"
   ],
-  "vendido": true,
-  "desde": "2026-12-19",
-  "vendido_em": "2026-12-20"
+  "vendido": false
  },
  {
   "id": "386790539",
@@ -216,9 +198,7 @@
   "cat": [
    "MPB"
   ],
-  "vendido": true,
-  "desde": "2026-12-19",
-  "vendido_em": "2026-12-20"
+  "vendido": false
  },
  {
   "id": "386790444",
@@ -237,9 +217,7 @@
   "cat": [
    "Rock nacional"
   ],
-  "vendido": true,
-  "desde": "2026-12-19",
-  "vendido_em": "2026-12-20"
+  "vendido": false
  },
  {
   "id": "386791020",
@@ -258,9 +236,7 @@
   "cat": [
    "Internacional"
   ],
-  "vendido": true,
-  "desde": "2026-12-19",
-  "vendido_em": "2026-12-20"
+  "vendido": false
  },
  {
   "id": "386790971",
@@ -278,9 +254,7 @@
   "cat": [
    "MPB"
   ],
-  "vendido": true,
-  "desde": "2026-12-19",
-  "vendido_em": "2026-12-20"
+  "vendido": false
  },
  {
   "id": "386790217",
@@ -299,9 +273,7 @@
   "cat": [
    "Rock nacional"
   ],
-  "vendido": true,
-  "desde": "2026-12-19",
-  "vendido_em": "2026-12-20"
+  "vendido": false
  },
  {
   "id": "386790905",
@@ -320,9 +292,7 @@
   "cat": [
    "MPB"
   ],
-  "vendido": true,
-  "desde": "2026-12-19",
-  "vendido_em": "2026-12-20"
+  "vendido": false
  },
  {
   "id": "386789901",
@@ -343,9 +313,7 @@
   "cat": [
    "Internacional"
   ],
-  "vendido": true,
-  "desde": "2026-12-19",
-  "vendido_em": "2026-12-20"
+  "vendido": false
  },
  {
   "id": "386790352",
@@ -366,8 +334,6 @@
   "cat": [
    "MPB"
   ],
-  "vendido": true,
-  "desde": "2026-12-19",
-  "vendido_em": "2026-12-20"
+  "vendido": false
  }
 ]
