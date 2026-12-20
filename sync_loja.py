@@ -9,6 +9,8 @@
 Uso: python3 sync_loja.py   (imprime um resumo do que mudou)
 """
 import html, json, os, re, sys, urllib.request
+from datetime import date
+HOJE = date.today().isoformat()
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOJA = 'https://campinasvinil.lojavirtualnuvem.com.br'
@@ -70,6 +72,7 @@ def main():
         velho = antigos.get(n['id'])
         if not velho:
             mudou.append(f"NOVO: {n['name']} (R$ {n['price']})")
+            n['desde'] = HOJE
             antigos[n['id']] = n
             continue
         for k in ('price', 'stock', 'name', 'desc_html', 'cat', 'url', 'imgs', 'available'):
@@ -80,10 +83,12 @@ def main():
         vend = not ((n.get('stock') or 0) > 0)
         if vend and not velho.get('vendido'):
             mudou.append(f"VENDIDO: {n['name']}")
+            velho['vendido_em'] = HOJE
         velho['vendido'] = vend
     for pid, o in antigos.items():
         if pid not in vistos and not o.get('vendido'):
             o['vendido'] = True
+            o['vendido_em'] = HOJE
             mudou.append(f"SAIU DA LOJA (marcado vendido): {o['name']}")
     json.dump(list(antigos.values()), open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('\n'.join(mudou) if mudou else 'sem mudanças')
