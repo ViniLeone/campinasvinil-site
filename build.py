@@ -252,6 +252,27 @@ def produto_page(p, imgs):
         </div>
         <p class="aviso">Você finaliza a compra na nossa loja segura (Nuvemshop): frete, Pix ou cartão. É peça única.</p>
         <p class="aviso aviso-local">Mora em Campinas? <a href="{e(wa(f"Oi! Moro em Campinas e quero o disco {p['artist']} - {p['title']}. Dá pra combinar a retirada sem frete?"))}">Chame no WhatsApp</a> para combinar a retirada sem frete.</p>'''
+    from urllib.parse import quote
+    link = f"{SITE}/loja/{p['slug']}/"
+    texto = f"{p['artist']} - {p['title']} na Campinas Vinil"
+    compartilhar = f'''<div class="compartilhar">
+          <p class="mono">Mostre pra alguém</p>
+          <div class="cmp-botoes">
+            <button type="button" class="cmp-btn" id="cmp-nativo" hidden data-titulo="{e(texto)}" data-url="{link}">Compartilhar</button>
+            <a class="cmp-btn" href="https://wa.me/?text={quote(texto + ': ' + link, safe='')}" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="cmp-btn" href="https://www.facebook.com/sharer/sharer.php?u={quote(link, safe='')}" target="_blank" rel="noopener">Facebook</a>
+            <button type="button" class="cmp-btn" id="cmp-copiar" data-url="{link}">Copiar link</button>
+          </div>
+          <p class="cmp-ok" id="cmp-ok" role="status" aria-live="polite"></p>
+        </div>
+<script>
+(function(){{
+  var n=document.getElementById('cmp-nativo'), c=document.getElementById('cmp-copiar'), ok=document.getElementById('cmp-ok');
+  if(navigator.share){{n.hidden=false;n.addEventListener('click',function(){{navigator.share({{title:n.dataset.titulo,text:n.dataset.titulo,url:n.dataset.url}}).catch(function(){{}});}});}}
+  c.addEventListener('click',function(){{var u=c.dataset.url;function feito(){{ok.textContent='Link copiado. É só colar no Instagram, WhatsApp ou onde quiser.';}}
+    if(navigator.clipboard){{navigator.clipboard.writeText(u).then(feito,function(){{prompt('Copie o link:',u);}});}}else{{prompt('Copie o link:',u);}}}});
+}})();
+</script>'''
     nota = 'Lacrado de fábrica' if p['capa'] == 'SS' else f'Capa <b>{e(p["capa"])}</b> · Disco <b>{e(p["midia"])}</b>'
     corpo = f'''<section class="produto">
   <div class="wrap">
@@ -276,6 +297,7 @@ def produto_page(p, imgs):
           <dt>Vem junto</dt><dd>{e(p['vem'])}</dd>
           <dt>Envio</dt><dd>Para todo o Brasil, com o vinil fora da capa para não rasgar a emenda. Ou retirada em Campinas, combinada pelo WhatsApp.</dd>
         </dl>
+        {compartilhar}
         {video}
       </div>
     </div>
@@ -655,6 +677,14 @@ h1{font-size:clamp(48px,9vw,96px)}
 .news-form input:focus{outline:2px solid var(--vinil);outline-offset:1px}
 .news-form .btn{margin-top:12px;cursor:pointer;border:0}
 .aviso-local a{color:inherit;font-weight:600;text-decoration:underline}
+.compartilhar{margin:28px 0 0;padding:18px 0 0;border-top:1px solid var(--linha)}
+.compartilhar .mono{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta-suave);margin:0 0 10px}
+.cmp-botoes{display:flex;flex-wrap:wrap;gap:8px}
+.cmp-btn{font:inherit;font-size:15px;font-weight:600;color:var(--vinil);background:var(--elevado);border:1px solid var(--linha-forte);border-radius:999px;padding:9px 16px;text-decoration:none;cursor:pointer;line-height:1.2}
+.cmp-btn:hover{background:var(--recuado)}
+.cmp-btn:focus-visible{outline:2px solid var(--selo);outline-offset:2px}
+#cmp-nativo{background:var(--vinil);color:var(--papel);border-color:var(--vinil)}
+.cmp-ok{font-size:14px;color:var(--mogiana);margin:8px 0 0;min-height:1em}
 .news-aviso{font-size:14px;margin:4px 0 0;opacity:.75}
 
 .blog-topo,.post,.obrigado{padding-top:56px}

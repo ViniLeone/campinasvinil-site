@@ -235,6 +235,14 @@ h1{font-size:clamp(48px,9vw,96px)}
 .news-form input:focus{outline:2px solid var(--vinil);outline-offset:1px}
 .news-form .btn{margin-top:12px;cursor:pointer;border:0}
 .aviso-local a{color:inherit;font-weight:600;text-decoration:underline}
+.compartilhar{margin:28px 0 0;padding:18px 0 0;border-top:1px solid var(--linha)}
+.compartilhar .mono{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta-suave);margin:0 0 10px}
+.cmp-botoes{display:flex;flex-wrap:wrap;gap:8px}
+.cmp-btn{font:inherit;font-size:15px;font-weight:600;color:var(--vinil);background:var(--elevado);border:1px solid var(--linha-forte);border-radius:999px;padding:9px 16px;text-decoration:none;cursor:pointer;line-height:1.2}
+.cmp-btn:hover{background:var(--recuado)}
+.cmp-btn:focus-visible{outline:2px solid var(--selo);outline-offset:2px}
+#cmp-nativo{background:var(--vinil);color:var(--papel);border-color:var(--vinil)}
+.cmp-ok{font-size:14px;color:var(--mogiana);margin:8px 0 0;min-height:1em}
 .news-aviso{font-size:14px;margin:4px 0 0;opacity:.75}
 
 .blog-topo,.post,.obrigado{padding-top:56px}

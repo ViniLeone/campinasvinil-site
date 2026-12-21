@@ -67,6 +67,24 @@
           <dt>Vem junto</dt><dd>Capa simples + LP. Esta edição não traz encarte avulso.</dd>
           <dt>Envio</dt><dd>Para todo o Brasil, com o vinil fora da capa para não rasgar a emenda. Ou retirada em Campinas, combinada pelo WhatsApp.</dd>
         </dl>
+        <div class="compartilhar">
+          <p class="mono">Mostre pra alguém</p>
+          <div class="cmp-botoes">
+            <button type="button" class="cmp-btn" id="cmp-nativo" hidden data-titulo="Raul Seixas - Mata Virgem na Campinas Vinil" data-url="https://campinasvinil.com.br/loja/raul-seixas-mata-virgem/">Compartilhar</button>
+            <a class="cmp-btn" href="https://wa.me/?text=Raul%20Seixas%20-%20Mata%20Virgem%20na%20Campinas%20Vinil%3A%20https%3A%2F%2Fcampinasvinil.com.br%2Floja%2Fraul-seixas-mata-virgem%2F" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="cmp-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcampinasvinil.com.br%2Floja%2Fraul-seixas-mata-virgem%2F" target="_blank" rel="noopener">Facebook</a>
+            <button type="button" class="cmp-btn" id="cmp-copiar" data-url="https://campinasvinil.com.br/loja/raul-seixas-mata-virgem/">Copiar link</button>
+          </div>
+          <p class="cmp-ok" id="cmp-ok" role="status" aria-live="polite"></p>
+        </div>
+<script>
+(function(){
+  var n=document.getElementById('cmp-nativo'), c=document.getElementById('cmp-copiar'), ok=document.getElementById('cmp-ok');
+  if(navigator.share){n.hidden=false;n.addEventListener('click',function(){navigator.share({title:n.dataset.titulo,text:n.dataset.titulo,url:n.dataset.url}).catch(function(){});});}
+  c.addEventListener('click',function(){var u=c.dataset.url;function feito(){ok.textContent='Link copiado. É só colar no Instagram, WhatsApp ou onde quiser.';}
+    if(navigator.clipboard){navigator.clipboard.writeText(u).then(feito,function(){prompt('Copie o link:',u);});}else{prompt('Copie o link:',u);}});
+})();
+</script>
         
       </div>
     </div>
