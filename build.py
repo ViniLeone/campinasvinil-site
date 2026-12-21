@@ -332,7 +332,12 @@ def produto_page(p, imgs):
         'offers': {'@type': 'Offer', 'url': url, 'priceCurrency': 'BRL', 'price': f"{float(p['price']):.2f}",
                    'availability': 'https://schema.org/SoldOut' if p['vendido'] else 'https://schema.org/InStock',
                    'itemCondition': 'https://schema.org/NewCondition' if p['capa'] == 'SS' else 'https://schema.org/UsedCondition',
-                   'seller': {'@type': 'Organization', 'name': 'Campinas Vinil', 'url': SITE + '/'}},
+                   'seller': {'@type': 'Organization', 'name': 'Campinas Vinil', 'url': SITE + '/'},
+                   # Política da página "Trocas e devoluções" da loja: 7 dias corridos, devolução pelo correio.
+                   'hasMerchantReturnPolicy': {'@type': 'MerchantReturnPolicy', 'applicableCountry': 'BR',
+                                               'returnPolicyCategory': 'https://schema.org/MerchantReturnFiniteReturnWindow',
+                                               'merchantReturnDays': 7, 'returnMethod': 'https://schema.org/ReturnByMail',
+                                               'merchantReturnLink': LOJA + '/trocas-e-devolucoes/'}},
     }
     return pagina(f"{p['artist']} - {p['title']} · vinil usado · Campinas Vinil", desc, f"/loja/{p['slug']}/", corpo, 'loja',
                   img=(imgs[0][0] if imgs[0][0].startswith('http') else f"/loja/{p['slug']}/{imgs[0][0]}"), ld=jsonld(ld))
