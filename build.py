@@ -167,8 +167,8 @@ NEWS = '''<section class="news" id="newsletter" aria-labelledby="t-news">
   <div class="wrap">
     <div class="news-txt">
       <p class="mono">Newsletter</p>
-      <h2 id="t-news">o garimpo da semana no seu e-mail<span class="ponto">.</span></h2>
-      <p>Uma vez por semana: os discos que chegaram, a história de um deles e o aviso antes de ir pro Instagram. Sem spam, sai quando quiser.</p>
+      <h2 id="t-news">o garimpo no seu e-mail<span class="ponto">.</span></h2>
+      <p>Os discos que chegaram e a história de um deles. Sem spam, sai quando quiser.</p>
     </div>
     <form class="news-form" method="POST" action="{BREVO_FORM}">
       <p class="oculto"><label>Não preencha: <input name="email_address_check" value="" tabindex="-1" autocomplete="off"></label></p>
@@ -525,7 +525,7 @@ def obrigado_page():
   <div class="wrap estreito">
     <p class="mono">Newsletter</p>
     <h1>falta só confirmar<span class="ponto">.</span></h1>
-    <p>Mandamos um e-mail para você. Clique no link de confirmação e pronto: toda semana chega o garimpo novo. Se não achar, olhe no spam ou em Promoções.</p>
+    <p>Mandamos um e-mail para você. Clique no link de confirmação e pronto: o próximo garimpo chega no seu e-mail. Se não achar, olhe no spam ou em Promoções.</p>
     <p><a class="btn btn-tinta" href="/loja/">Ver os discos <span class="seta" aria-hidden="true">→</span></a></p>
   </div>
 </section>
