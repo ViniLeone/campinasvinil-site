@@ -55,6 +55,16 @@ def parse(o):
         if mm:
             info[mm.group(1).strip()] = clean(mm.group(2))
     resumo = clean(ps[0]) if ps else ''
+    if not info and len(ps) >= 3:
+        # formato novo (30/12): parágrafos livres; "Estado: ..." em texto corrido
+        txt = [clean(p) for p in ps]
+        est = next((t for t in txt if t.startswith('Estado:')), '')
+        G = r'(NM|EX|VG\+|VG-|VG|G\+|G)(?![\w+-])'
+        gc = re.search(r'[Cc]apa[^.]*?\b' + G, est)
+        gm = re.search(r'[Vv]inil:? ' + G, est)
+        if gc and gm:
+            info = {'Ficha': txt[1], 'Estado': f'CAPA {gc.group(1)} / MÍDIA {gm.group(1)}',
+                    'Vem junto': (lambda v: v[:1].upper() + v[1:])(est[len('Estado:'):].strip())}
     estado = info.get('Estado', '')
     g = re.match(r'CAPA(?: \(PVC\))? (\S+) / MÍDIAS? (\S+)', estado)
     capa, midia = (g.group(1), g.group(2)) if g else (('SS', 'SS') if estado.startswith('SS') else ('', ''))

@@ -64,7 +64,7 @@
   "id": "386790688",
   "variant": 1656772857,
   "name": "LP Vinil Chico Buarque - Meus Caros Amigos (1976 Philips Original)",
-  "price": 65,
+  "price": 75,
   "pix": "R$90,25",
   "stock": 1,
   "available": true,
@@ -109,7 +109,7 @@
   "id": "386790320",
   "variant": 1656771227,
   "name": "LP Vinil Duplo Chico Buarque - Ópera do Malandro (1979) Completo",
-  "price": 99,
+  "price": 109,
   "pix": "R$158,65",
   "stock": 1,
   "available": true,
@@ -152,7 +152,7 @@
   "id": "386790291",
   "variant": 1656771016,
   "name": "LP Vinil Janis Joplin - Forever (1982 Columbia Nacional)",
-  "price": 79,
+  "price": 99,
   "pix": "R$164,35",
   "stock": 1,
   "available": true,
@@ -214,7 +214,7 @@
   "id": "386790444",
   "variant": 1656771872,
   "name": "LP Vinil Legião Urbana - As Quatro Estações (1989 EMI Original)",
-  "price": 185,
+  "price": 199,
   "pix": "R$148,20",
   "stock": 1,
   "available": true,
@@ -234,7 +234,7 @@
   "id": "386791020",
   "variant": 1656774209,
   "name": "LP Vinil Nat King Cole - O Melhor de Nat King Cole (1979 Som Livre)",
-  "price": 29,
+  "price": 39,
   "pix": "R$55,10",
   "stock": 1,
   "available": true,
@@ -313,7 +313,7 @@
   "id": "386789901",
   "variant": 1656769136,
   "name": "LP Vinil The Beatles - Beatles For Sale (Capa Dupla, EMI-Odeon)",
-  "price": 199,
+  "price": 189,
   "pix": "R$213,75",
   "stock": 1,
   "available": true,
@@ -372,7 +372,8 @@
   "cat": [
    "MPB"
   ],
-  "desde": "2026-12-24"
+  "desde": "2026-12-24",
+  "vendido": false
  },
  {
   "id": "390293273",
@@ -394,13 +395,14 @@
   "cat": [
    "MPB"
   ],
-  "desde": "2026-12-24"
+  "desde": "2026-12-24",
+  "vendido": false
  },
  {
   "id": "390293245",
   "variant": 1666101659,
   "name": "LP Vinil Tim Maia - Tim Maia (1986 Continental c/ Encarte)",
-  "price": 65,
+  "price": 75,
   "pix": "R$61,75",
   "stock": 1,
   "available": true,
@@ -414,13 +416,14 @@
   "cat": [
    "MPB"
   ],
-  "desde": "2026-12-24"
+  "desde": "2026-12-24",
+  "vendido": false
  },
  {
   "id": "390293222",
   "variant": 1666101573,
   "name": "LP Vinil Titãs - Tudo ao Mesmo Tempo Agora (1991 WEA Capa Dupla)",
-  "price": 89,
+  "price": 109,
   "pix": "R$84,55",
   "stock": 1,
   "available": true,
@@ -435,13 +438,14 @@
   "cat": [
    "Rock nacional"
   ],
-  "desde": "2026-12-24"
+  "desde": "2026-12-24",
+  "vendido": false
  },
  {
   "id": "390293191",
   "variant": 1666101443,
   "name": "LP Vinil Gal Costa - Gal Tropical (1979 Philips Capa Dupla)",
-  "price": 79,
+  "price": 109,
   "pix": "R$75,05",
   "stock": 1,
   "available": true,
@@ -451,11 +455,12 @@
    "//dcdn-us.mitiendanube.com/stores/008/613/669/products/21-gal-costa-gal-tropical-2-img_9212-b9dd899ac63c9306cc17981463599669",
    "//dcdn-us.mitiendanube.com/stores/008/613/669/products/21-gal-costa-gal-tropical-3-img_9213-e0acc9b5190f71ede217981463599956"
   ],
-  "desc_html": "<p>Prensagem original de 1979 da Philips, Série Prata, com capa dupla. Tem Índia, Noites Cariocas, Força Estranha e A Preta do Acarajé.</p>\n<p><strong>Ficha:</strong> Philips · 6349.412 · Brasil, 1979</p>\n<p><strong>Estado:</strong> CAPA VG / MÍDIA VG</p>\n<p><strong>Vem junto:</strong> Capa dupla + LP. Não vem o pôster. Capa com vincos, etiqueta de preço e uma assinatura à caneta na frente e no verso (não é autógrafo autenticado).</p>\n<p>O vinil vai fora da capa principal no envio, para não rasgar a emenda. Retirada em mãos em Campinas/SP, combinada pelo WhatsApp. Veja o que cada nota quer dizer na página <a href=\"/gradacao/\">Gradação</a>.</p>",
+  "desc_html": "<p>Prensagem original de 1979 da Philips, Série Prata, com capa dupla. Tem Índia, Noites Cariocas, Força Estranha e A Preta do Acarajé.</p>\n<p><strong>Ficha:</strong> Philips · 6349.412 · Brasil, 1979</p>\n<p><strong>Estado:</strong> CAPA VG / MÍDIA VG+</p>\n<p><strong>Vem junto:</strong> Capa dupla + LP. Não vem o pôster. Capa com vincos, etiqueta de preço e uma assinatura à caneta na frente e no verso (não é autógrafo autenticado).</p>\n<p>O vinil vai fora da capa principal no envio, para não rasgar a emenda. Retirada em mãos em Campinas/SP, combinada pelo WhatsApp. Veja o que cada nota quer dizer na página <a href=\"/gradacao/\">Gradação</a>.</p>",
   "cat": [
    "MPB"
   ],
-  "desde": "2026-12-24"
+  "desde": "2026-12-24",
+  "vendido": false
  },
  {
   "id": "390293124",
@@ -476,7 +481,9 @@
   "cat": [
    "Rock nacional"
   ],
-  "desde": "2026-12-24"
+  "desde": "2026-12-24",
+  "vendido": true,
+  "vendido_em": "2026-12-31"
  },
  {
   "id": "390293054",
@@ -495,7 +502,8 @@
   "cat": [
    "MPB"
   ],
-  "desde": "2026-12-24"
+  "desde": "2026-12-24",
+  "vendido": false
  },
  {
   "id": "390292832",
@@ -516,6 +524,149 @@
   "cat": [
    "MPB"
   ],
-  "desde": "2026-12-24"
+  "desde": "2026-12-24",
+  "vendido": false
+ },
+ {
+  "id": "390994272",
+  "variant": 1668350830,
+  "name": "LP Vinil Duke Ellington - O Duque do Jazz (1980 Gigantes do Jazz c/ Livreto)",
+  "price": 49,
+  "pix": "R$46,55",
+  "stock": 1,
+  "available": true,
+  "url": "https://campinasvinil.lojavirtualnuvem.com.br/produtos/lp-vinil-duke-ellington-o-duque-do-jazz-gigantes-do-jazz-abril-1980-c-livreto-13p0i/",
+  "imgs": [
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/32-duke-ellington-o-duque-do-jazz-1-img_9321-68d906ac5508acfda317985955199618",
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/32-duke-ellington-o-duque-do-jazz-2-img_9322-e8150d5aa07f86193717985955200023",
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/32-duke-ellington-o-duque-do-jazz-4-img_9324-c7918bfd967cb3145c17985955199719"
+  ],
+  "desc_html": "<p>Da coleção Gigantes do Jazz, da Abril Cultural, com Caravan, Echoes of Harlem, I Let a Song Go Out of My Heart, The Hawk Talks e Solitude. A capa abre como um livro, com textos e fotos sobre o Duke.</p>\n<p>Edição brasileira da Abril Cultural, 1980 (GDJ-07).</p>\n<p>Estado: vinil VG+, lavado. Vem com o livreto completo de textos e fotos. Capa-livro VG- com marcas de uso, desgaste no papel embaixo no verso e etiqueta de preço antiga.</p>\n<p>Campinas Vinil: discos usados, lavados e com o estado descrito. Entrega em mãos em Campinas ou envio pelos Correios. Veja o que cada nota quer dizer na página <a href=\"/gradacao/\">Gradação</a>.</p>",
+  "cat": [
+   "Internacional"
+  ],
+  "desde": "2026-12-31"
+ },
+ {
+  "id": "390994196",
+  "variant": 1668350594,
+  "name": "LP Vinil Sá & Guarabyra - 10 Anos Juntos (1983 RCA, Ao Vivo)",
+  "price": 45,
+  "pix": "R$42,75",
+  "stock": 1,
+  "available": true,
+  "url": "https://campinasvinil.lojavirtualnuvem.com.br/produtos/lp-vinil-sa-guarabyra-10-anos-juntos-1983-rca-ao-vivo-ody0k/",
+  "imgs": [
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/31-sa-e-guarabyra-10-anos-juntos-1-img_9311-a2c2da99f4917e89ef17985954718015",
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/31-sa-e-guarabyra-10-anos-juntos-2-img_9312-8e365372430e04f45b17985954720237"
+  ],
+  "desc_html": "<p>A dupla do rock rural comemorando dez anos de estrada, ao vivo. Tem Caçador de Mim, Espanhola, Dona, O Jeito de Viver e Vem Queimando a Nave Louca.</p>\n<p>Edição brasileira da RCA, 1983 (103.0569).</p>\n<p>Estado: o destaque é o vinil: VG+, lavado e pronto para tocar. A capa, G+, tem história, com desgaste no papel da borda de cima e do canto esquerdo, como mostram as fotos.</p>\n<p>Campinas Vinil: discos usados, lavados e com o estado descrito. Entrega em mãos em Campinas ou envio pelos Correios. Veja o que cada nota quer dizer na página <a href=\"/gradacao/\">Gradação</a>.</p>",
+  "cat": [
+   "MPB"
+  ],
+  "desde": "2026-12-31"
+ },
+ {
+  "id": "390994145",
+  "variant": 1668350427,
+  "name": "LP Vinil Bluegrass Banjos - Vários Artistas (1982 RCA)",
+  "price": 39,
+  "pix": "R$37,05",
+  "stock": 1,
+  "available": true,
+  "url": "https://campinasvinil.lojavirtualnuvem.com.br/produtos/lp-vinil-bluegrass-banjos-coletanea-1982-rca-dolly-parton-waylon-john-denver-1ow5w/",
+  "imgs": [
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/30-varios-bluegrass-banjos-1-img_9301-670de8081f42eff80917985954368144",
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/30-varios-bluegrass-banjos-2-img_9302-a7a4c15c79337fcd0f17985954367691",
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/30-varios-bluegrass-banjos-3-img_9303-8ad52cd778abd0b55417985954368377",
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/30-varios-bluegrass-banjos-4-img_9304-ac423e4e0c8290603f17985973847376"
+  ],
+  "desc_html": "<p>Banjo e violino do começo ao fim, com Alabama, Jerry Reed, Dolly Parton, Waylon Jennings, John Denver e Lester Flatt.</p>\n<p>Edição brasileira da RCA, 1982 (104.4168).</p>\n<p>Estado: vinil VG+, lavado. Exemplar promocional da RCA, com carimbo de amostra grátis e algumas faixas marcadas à caneta no verso. Capa VG.</p>\n<p>Campinas Vinil: discos usados, lavados e com o estado descrito. Entrega em mãos em Campinas ou envio pelos Correios. Veja o que cada nota quer dizer na página <a href=\"/gradacao/\">Gradação</a>.</p>",
+  "cat": [
+   "Internacional"
+  ],
+  "desde": "2026-12-31"
+ },
+ {
+  "id": "390994085",
+  "variant": 1668350244,
+  "name": "LP Vinil Information Society - Information Society (1988 c/ Encarte)",
+  "price": 89,
+  "pix": "R$84,55",
+  "stock": 1,
+  "available": true,
+  "url": "https://campinasvinil.lojavirtualnuvem.com.br/produtos/lp-vinil-information-society-information-society-1988-c-encarte-1bxhu/",
+  "imgs": [
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/29-information-society-information-society-1-img_9291-c1a1ecb19ee2f0ccff17985953999746",
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/29-information-society-information-society-2-img_9292-1602d47baba3bd26ef17985953999581",
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/29-information-society-information-society-3-img_9293-87b3d8f5756dfc330817985954000045",
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/29-information-society-information-society-4-img_9294-a106b102045473245117985954002735"
+  ],
+  "desc_html": "<p>O álbum de 1988 do Information Society, synthpop americano do fim dos anos 80, com What's On Your Mind (Pure Energy), Walking Away, Repetition e Running.</p>\n<p>Edição brasileira de 1988, Stiletto/Tommy Boy (fabricado pela BMG Ariola, 230.4015).</p>\n<p>Estado: vinil VG+, testado e tocando limpo. Vem com o encarte original de fotos e letras. Capa VG- com marcas de uso e um canto de cima amassado. Marca visível no lado B, não afeta o som.</p>\n<p>Campinas Vinil: discos usados, lavados e com o estado descrito. Entrega em mãos em Campinas ou envio pelos Correios. Veja o que cada nota quer dizer na página <a href=\"/gradacao/\">Gradação</a>.</p>",
+  "cat": [
+   "Internacional"
+  ],
+  "desde": "2026-12-31"
+ },
+ {
+  "id": "390994053",
+  "variant": 1668350080,
+  "name": "LP Vinil Elizeth Cardoso, Zimbo Trio e Jacob do Bandolim - Vol. I (1968 MIS)",
+  "price": 59,
+  "pix": "R$56,05",
+  "stock": 1,
+  "available": true,
+  "url": "https://campinasvinil.lojavirtualnuvem.com.br/produtos/lp-vinil-elizeth-cardoso-zimbo-trio-e-jacob-do-bandolim-vol-i-1968-mis-original-1i06x/",
+  "imgs": [
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/28-elizeth-cardoso-zimbo-trio-e-jacob-do-bandolim-vol-i-1-img_9281-6315a199221a2e501517985953649113",
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/28-elizeth-cardoso-zimbo-trio-e-jacob-do-bandolim-vol-i-2-img_9282-6edc5e09ab44a34e3d17985953650342",
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/28-elizeth-cardoso-zimbo-trio-e-jacob-do-bandolim-vol-i-3-img_9283-9b45137dbdfd90046717985953647003",
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/28-elizeth-cardoso-zimbo-trio-e-jacob-do-bandolim-vol-i-4-img_9284-36cd39bf9bad0b5fea17985973689212"
+  ],
+  "desc_html": "<p>Um registro histórico: Elizeth Cardoso, o Zimbo Trio e Jacob do Bandolim ao vivo no Teatro João Caetano, num recital produzido por Hermínio Bello de Carvalho para o Museu da Imagem e do Som. Samba, choro e canção no mesmo palco.</p>\n<p>Original brasileira de 1968, do MIS (MIS 004).</p>\n<p>Estado: capa original de 1968, G+, que viveu bastante: falta um pedaço do papel no canto da frente (dá para ver nas fotos). Vinil VG, lavado, com uma anotação no selo. Uma peça de história da música brasileira.</p>\n<p>Campinas Vinil: discos usados, lavados e com o estado descrito. Entrega em mãos em Campinas ou envio pelos Correios. Veja o que cada nota quer dizer na página <a href=\"/gradacao/\">Gradação</a>.</p>",
+  "cat": [
+   "MPB"
+  ],
+  "desde": "2026-12-31"
+ },
+ {
+  "id": "390994012",
+  "variant": 1668349880,
+  "name": "LP Vinil Roberto Carlos - Roberto Carlos 1971 \"Detalhes\" (Reedição CBS 1977)",
+  "price": 59,
+  "pix": "R$56,05",
+  "stock": 1,
+  "available": true,
+  "url": "https://campinasvinil.lojavirtualnuvem.com.br/produtos/lp-vinil-roberto-carlos-roberto-carlos-1971-cbs-o-disco-de-detalhes-1e9sx/",
+  "imgs": [
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/27-roberto-carlos-roberto-carlos-1971-1-img_9271-e8f03df566da32fb5317985953299818",
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/27-roberto-carlos-roberto-carlos-1971-2-img_9272-206902762df490de2317985953299862"
+  ],
+  "desc_html": "<p>O disco de Detalhes, com a capa desenhada. Também tem Como Dois e Dois, de Caetano, Debaixo dos Caracóis dos Seus Cabelos e Amada Amante.</p>\n<p>Reedição brasileira da CBS de 1977 (selo laranja, ℗ 1977) do álbum de 1971. A capa traz a data original.</p>\n<p>Estado: capa VG- com as marcas do tempo e o nome da antiga dona escrito na frente (não é autógrafo). Vinil VG, lavado: lado A bem conservado, lado B com riscos finos que não afetam o áudio.</p>\n<p>Campinas Vinil: discos usados, lavados e com o estado descrito. Entrega em mãos em Campinas ou envio pelos Correios. Veja o que cada nota quer dizer na página <a href=\"/gradacao/\">Gradação</a>.</p>",
+  "cat": [
+   "MPB"
+  ],
+  "desde": "2026-12-31"
+ },
+ {
+  "id": "390993967",
+  "variant": 1668349654,
+  "name": "LP Vinil Roberto Carlos - Roberto Carlos (1979 CBS, Capa Dupla)",
+  "price": 39,
+  "pix": "R$37,05",
+  "stock": 1,
+  "available": true,
+  "url": "https://campinasvinil.lojavirtualnuvem.com.br/produtos/lp-vinil-roberto-carlos-roberto-carlos-1979-cbs-capa-dupla-td8he/",
+  "imgs": [
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/26-roberto-carlos-roberto-carlos-1979-1-img_9261-6a61a73392fd07a02f17985952760597",
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/26-roberto-carlos-roberto-carlos-1979-2-img_9262-53ddbe3a47995017b517985952760484",
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/26-roberto-carlos-roberto-carlos-1979-3-img_9263-a9ad929fa4eff537f917985952760989",
+   "//dcdn-us.mitiendanube.com/stores/008/613/669/products/26-roberto-carlos-roberto-carlos-1979-4-img_9264-ea840ad786638cfc9417985973397088"
+  ],
+  "desc_html": "<p>O disco do Rei de 1979, com Na Paz do Seu Sorriso, Desabafo, Abandono e Meu Querido, Meu Velho, Meu Amigo, a canção que ele fez para o pai. Vem em capa dupla, com foto do Roberto na parte de dentro.</p>\n<p>Edição brasileira da CBS, 1979 (230045).</p>\n<p>Estado: capa dupla VG, com as marcas de uso de um disco de 1979 (lombada e cantos). Vinil VG, lavado e pronto para tocar.</p>\n<p>Campinas Vinil: discos usados, lavados e com o estado descrito. Entrega em mãos em Campinas ou envio pelos Correios. Veja o que cada nota quer dizer na página <a href=\"/gradacao/\">Gradação</a>.</p>",
+  "cat": [
+   "MPB"
+  ],
+  "desde": "2026-12-31"
  }
 ]
